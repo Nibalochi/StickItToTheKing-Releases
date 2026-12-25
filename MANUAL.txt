@@ -1,0 +1,356 @@
+================================================================================
+                         STICK IT TO THE KING — MANUAL
+                                 Test release of 24 December 2026
+================================================================================
+
+IN SHORT
+--------
+  You are a knight in a labyrinth that belongs to the King. Take what is in
+  your tent, go down, take more from those who are in your way, and get it home.
+  What you bring back is yours. What you wear when you fall is on somebody
+  else. Fell the King's eight servants, and he comes himself.
+
+
+CONTROLS
+--------
+  W / A / S / D         Move (W walks where you look)
+  Mouse                 Look. A blow lands where you look: head, body, arms or
+                        legs. The small figure under the aim shows which, and
+                        what armour still guards it
+  Left-Click (tap)      Light blow; tap on for a string of three
+  Left-Click (hold)     Heavy blow: slow, breaks a guard
+  Right-Click (hold)    Block. Raise it just as his blade flashes to PARRY
+  Space                 Dodge
+  E                     Kick; also opens your tent, and the armourer's shop and
+                        armoury, when you stand at them
+  V                     Your other weapon. Kept down, the one you put away is
+                        thrown to the floor
+  I                     Your pack, and what lies within reach
+  Middle-Click          Take up the weapon at your feet; or take a torch, crate,
+                        barrel, urn, body or limb, and throw it with a second
+                        click (look higher to throw further)
+  F                     Bind a wound with your cloak: 35% of your health (the
+                        King's tabard: 20%) over 3 seconds. The cloak is spent
+  Left Shift            Sprint
+  C (hold)              Creep: slow and nearly silent
+  Q  /  Tab             Lock on to a foe  /  the next one
+  M (hold)              The map
+  H                     Show or hide the controls on the screen
+  R                     Try again (in the labyrinth: wake at the stairs)
+  Enter                 On to the next duel
+  Esc                   Pause: sound, blood, video, back to the Courtyard
+
+GAMEPAD (XBOX / PLAYSTATION)
+----------------------------
+  Left Stick            Move; half way: creep; pressed in: sprint
+  Right Stick           Look. Locked on, hold it up for the head, down for the
+                        legs, sideways for the arms; a flick picks the next foe
+  RB / R1               Tap: light blow. Hold: heavy blow
+  LB or LT / L1 or L2   Block, or parry at the flash
+  B / Circle            Dodge
+  A / Cross             Kick; open the tent, shop or armoury
+  Y / Triangle          Your other weapon (held: throw it down)
+  RT / R2               Take up, take, throw
+  X / Square            Bind a wound with the cloak
+  R3                    Lock on
+  D-pad Up (hold)       The map
+  D-pad Down            Your pack
+  D-pad Left / Right    The next foe while locked on
+  Start / Options       Pause
+  View / Create         Try again
+
+  Alone, Player 1 may use a gamepad or the keyboard at any time: the game goes
+  by whichever you touched last.
+
+
+THE FIGHT
+---------
+  One meter for everything: BREATH, the green flask. Swinging, blocking,
+  dodging and being hit all cost it; a parry gives some back. It returns when
+  you stop. At nothing you are WINDED: your guard drops and you can be floored.
+  The same goes for them. A winded foe is the moment for a heavy blow.
+
+  Light beats a slow heavy.  A block stops a light.  A heavy or a kick opens a
+  block.  A parry or a dodge beats a heavy.
+
+  - The flash of a foe's blade is the moment to parry. White can be blocked;
+    red-hot breaks a guard: parry it or dodge.
+  - After a block, strike at once: the answer comes quicker than usual.
+  - The head hurts most, the body costs him breath, a hurt arm hits weaker, a
+    hurt leg walks slower. The same is true of you, though your injuries are
+    milder and pass.
+  - Get behind him. A blade in the back does far more.
+  - A kick wounds nobody, but it pushes. Onto wall spikes it kills; into other
+    foes it bowls them over; off a dais they fall. You can be pushed too: spikes
+    make you bleed, and kill you when you are nearly dead and winded.
+  - Bleeding is stopped by the cloak, or by eating something.
+  - One foe attacks each knight at a time. They can hit each other.
+
+  ARMOUR guards only its own part: helmet the head, breastplate the body,
+  shoulders and gauntlets the arms, greaves and boots the legs. It is whole,
+  then battered, then gone. Hit where he is bare. A shield wears out as well.
+
+
+WEAPONS
+-------
+  Sword          Quick, even, cuts. The one to learn with.
+  Hand axe       Short. Splits shields.
+  Dagger         Very quick, very short; in the back it is the worst of all.
+  War pick       Goes through plate.
+  Flail          Swings part of its blow round a guard.
+  Spear          Two hands, long. Useless when someone is inside its point.
+  Halberd        Two hands, long and heavy, wide swings. Also bad up close.
+  Great hammer   Two hands, slow. Ruins armour, floors a tired man.
+
+  You carry a primary and a secondary, and what fits in the pack. A weapon in
+  the pack has to be made ready first, which takes a moment. One-handed weapons
+  go with a shield. A worn weapon grows dull but never breaks. With nothing in
+  your hands you still have fists and boots.
+
+  Using a weapon earns MASTERY with it: at 300 and 800 points you are back on
+  your guard a little sooner after a swing.
+
+
+YOUR GEAR
+---------
+  THE PACK (I, D-pad Down) is a grid of 5 by 6 blocks. Everything takes up
+  room: a dagger 1 by 2, a sword 1 by 4, a breastplate 3 by 4. Your pack does
+  not stop the world: look for a quiet corner.
+    Mouse: drag things. Right-Click or F puts a thing on, readies it or eats it.
+    Keys and pad: arrows or stick to move, Enter or A to use or lift.
+    R (Y) turns a lifted thing, G (View) drops it.
+
+  THE TENT in the Courtyard holds your CACHE, 10 by 12 blocks, and your bank.
+  What is in it is safe. The FREE SET is always there: a sword, a shield, an
+  iron cap, leather boots, a tattered cloak and some bread. It cannot be sold.
+
+  THE ARMOURER sells basic weapons, basic armour and finery (looks only). He
+  mends anything for up to a quarter of its worth. He buys at a fifth of its
+  worth, less if it is worn, and never pays more than 60 coins.
+
+  GRADES
+    Basic          Everywhere.
+    Steel          From floor 3. Lasts twice as long, 10% better.
+    Gilded         From floor 6, on elites and Vault Guardians, and from bosses.
+                   Lasts three times as long, 15% better.
+    Named          A boss's own weapon. Each does something of its own.
+
+  The fallen leave what they wore and carried, as worn as the fight left it.
+  Smash a weapon rack or an armour stand for something basic.
+
+  THE ARMOURY beside him: your face (ten, all free), plume and other finery.
+
+
+FALLING, AND GETTING HOME
+-------------------------
+  If you fall in the labyrinth you may wake at the stairs, in your shirt.
+  Whoever felled you wears your gear and has the run's coins: beat him and both
+  are yours again. (A boss takes nothing. It lies in his hall.) There is a
+  weapon rack near the stairs. You can try as often as you like, but your
+  blessings are gone, and a few poor guards come up each time.
+
+  You bring your gear and coins home by the stairs up after a boss, or by a
+  hidden way out: now and then there is a crack behind one of the King's
+  tabards. Going back by the pause menu gives up all you carried.
+
+  The Daily Seed gives you one life.
+
+
+GAME MODES
+----------
+  THE COURTYARD
+    The game starts here. One straw dummy takes blows; the other swings, for
+    you to parry. A checklist at the top left goes through the fight and hides
+    once you have done it all. You cannot die here.
+    - Your tent: cache, bank and free set. The second tent is Player 2's.
+    - The armourer at the grindstone, and the armoury beside him.
+    - The great west door: the duels and co-op.
+    - The gate in the far wall: the Endless Labyrinth.
+    - The fountain heals. The green-cloaked sage teaches in parables.
+
+  DUELS (BOUTS 1 - 5)
+    Five escalating arena duels: Striker, Spearman, 1v2 Flanking Pair,
+    1v2 Heavy Bruiser, and the Master Duelist. You fight in the gear you wear
+    and keep it, win or lose. The nobles throw coins when you win; they go
+    straight into your bank.
+
+  CHAMPION'S GAUNTLET
+    Clear Bout 5 and the Champion's Gauntlet opens: all five duels again
+    against sharper foes. They close in sooner, block and parry
+    more and string more blows together. Gauntlet bouts give 1.5x mastery XP.
+    Start it from the final victory banner or the west door's menu
+    (the button appears once it is unlocked, and the unlock is saved).
+
+  ENDLESS MODULAR LABYRINTH (THE GATE)
+    Step up to the gate in the courtyard's far wall to
+    enter an endless procedural labyrinth:
+    - Share a SEED (or use the DAILY seed) to race the exact same floors
+      against friends using the live STOPWATCH & per-floor splits.
+    - Chart unknown halls on the fog-of-war map (hold M) as you
+      come near them. In coop the map is
+      shared: whatever either player has seen is charted on both maps, and
+      your partner shows as an orange arrow.
+    - Watch out for patrolling guards and hooded ARCHERS (room loops &
+      corridor sentries). Archers kite away and loose arrows: evade, or close
+      the distance. Break line-of-sight around walls and stone pillars so
+      they must investigate your last known position.
+    - The King's Feast (roast turkey: restores +50% max HP, or full HP if
+      already above 50%) hides under the food tables of feast halls: break
+      the table to get at it. Your health carries across floors!
+    - The stairwell down is locked: slay the floor's Vault Guardian, take
+      the Vault Key it drops, and descend to the next deeper floor. Every
+      5th floor is a boss's hall instead, sealed until the boss falls.
+    - Guards see and hear. An eye over a guard fills as it notices you:
+      creep, keep to the dark and stay out of its sight, and a blow in the
+      back opens it at once.
+    - At each stairwell you may swear an OATH for the next floor (raise no
+      guard, slay every foe, be quick, eat nothing, swap no weapon). Keep it
+      and it pays coins and a blessing: Might (damage), Vigour (health) or
+      Ward (damage taken), for the rest of the run.
+    - From floor 6 some guards are ELITES. What they wear tells you how they
+      are stronger: shoulder plates, red horns, pale wings and more. A fallen
+      elite leaves a morsel of food.
+    - A fallen boss leaves three RELICS; take one. One time in three he leaves
+      his own weapon too, otherwise something gilded. A stair goes home from
+      his hall, and another further down.
+
+  WHO YOU WILL MEET
+    Striker    Presses in strings and tires himself. Block it out, then hit.
+    Spearman   Keeps you at the point. Get inside it, or go for the legs.
+    Bruiser    Great hammer, bare head. Dodge past him.
+    Duelist    Parries a steady rhythm. Vary it, and kick him.
+    Archer     Runs from you. Use cover, throw things, corner him.
+    Warden     War pick, heavy plate, drops a cage. Batter the plate off.
+    Snuffer    Comes out of the dark. Keep a torch lit.
+    Mummer     Vanishes and runs round behind you. Follow the gold dust and the
+               bells, and turn.
+
+  BOSSES
+    A red mark on the floor is where a blow will land; its fill is the time
+    you have left. A boss is never floored or thrown. His armour comes off in
+    stages, and where it is off he is hurt more. Falling for his weakness costs
+    him the most breath:
+    - The Castellan: a wall from the front. Get round behind.
+    - The Headsman: strike a bell to lift his sentence.
+    - The Gaoler: blows from behind knock keys off; a key frees a prisoner to
+      fight for you. At half health spikes rise under half the floor at a
+      time: the marked plates rattle for a second and a half first. Step to
+      any plate that is not marked.
+    - The King's Champion: learns a move you repeat. Mix your blows.
+    - The Glutton: runs to a laden table to heal. Break the tables first.
+    - The Lantern-Eater: can only be hurt in firelight.
+    - The Masquerade: only the real one casts a shadow.
+    - The Herald: his planted banner shields him. Cut it down.
+    - THE KING comes when all eight have fallen, on the next boss's floor (not
+      on the Daily Seed). Keep off the ground he marks; when he has finished,
+      his sword is stuck.
+
+  SPLIT-SCREEN COOP (TWO PLAYERS, ONE SCREEN)
+    Pick a coop option at the bottom of the west door's menu:
+    - "Coop: Keyboard+Mouse & Pad": Player 1 plays with keyboard and mouse,
+      Player 2 with the first connected gamepad. Or the other way round:
+      Player 1 on the gamepad, Player 2 on keyboard and mouse.
+    - "Coop: Two Gamepads": Player 1 uses the first gamepad, Player 2 the
+      second. The keyboard and mouse then only work the menus.
+    Coop starts in the Courtyard and stays on in every mode (Duels and
+    the Endless Labyrinth) until you pick
+    "Solo (End Coop)". The screen splits down the middle: Player 1 on the
+    left, Player 2 (gold sash) on the right, with Player 2's vitals card at
+    the bottom of the right half. Each has their own tent,
+    pack, coins and weapons, looks through their own knight's eyes and locks on
+    for themselves. Hand something over by dropping it.
+    - One ordinary enemy at a time goes for each knight.
+    - A boss stands 1.6 times as much against two, and holds a grudge: he goes
+      for whoever hurt him most of late. Take turns at his back.
+    - A player whose HP runs out is DOWNED, not killed. Stand beside them
+      for 3 seconds to revive them at 35% HP; the ring over them shows the
+      progress. Only when both are down at once do you lose
+      your gear (see FALLING).
+    - Clearing a bout or descending a labyrinth floor
+      brings a downed partner back up.
+    - Either player can eat a Feast (it heals whoever eats it), take the
+      Vault Key, take the stairwell down or enter the courtyard's gate.
+    - Mastery is shared: each player earns it for the weapon they hold.
+    - The full-screen blood and winded-fog effects are off in split-screen,
+      since they would cover both halves (online, each player sees their own).
+
+  ONLINE COOP OVER A LOCAL NETWORK (EARLY VERSION)
+    Two computers on the same network, each running the same build:
+    - Host: press "Host LAN" under "Online Coop" in the west door's
+      menu. The menu shows your address (for example 192.168.1.20) and a
+      4-character join code (for example 3QKP); tell both to the joining
+      player. A new code is made each time you host. If
+      Windows asks whether to let the game through the firewall, allow it
+      on private networks.
+    - Join: type the host's address in the box, the join code in the box
+      under it, and press "Join" (or Enter). Upper or lower case both work.
+      You can add a port as 192.168.1.20:24680; the default is 24680.
+      Without the right code the host turns the connection away.
+    When the second player joins, the host's game switches to coop in the
+    Courtyard and the joining player controls Player 2 with their own
+    keyboard, mouse or gamepad. The coop rules (revives, gear, weapons)
+    are the same as split-screen coop, but nobody shares a screen:
+    - The host plays full-screen, following Player 1, with Player 2's card
+      under their own. The joining player sees the same fight full-screen,
+      following Player 2, with Player 1's card under theirs and the ping in
+      the title bar. Each player hears the fight from their own knight.
+    - The host chooses the mode: bouts, the labyrinth stairwell,
+      retries and Training are all picked on the host's screen, and the
+      joining game follows. Each player brings and keeps the
+      gear and coins of their own game.
+    - The joining screen shows the fight about a tenth of a second behind
+      the host. Your own knight still walks, turns and raises its guard the
+      moment you press; if the host disagrees about where you are, it glides
+      back into place. Attacks and evades start when the host gets them.
+    - Parries and dodges are judged by what Player 2 saw: a guard raised
+      or a dodge started just before the hit on the joining screen counts,
+      even if it reached the host a little late (the host waits up to 0.3 s
+      for it). A guard raised long before the hit still blocks.
+    - Esc opens the menu on either side, but online coop never pauses: the
+      fight runs on. Your knight stands still and shows a MENU OPEN tag,
+      both over the knight and on its card, on both screens, and enemies
+      leave it alone (they go for your partner, or wait if both of you are
+      in a menu). "Leave Online Game" ends it. If the joining player
+      leaves, the host keeps hosting and someone can join again (a menu
+      still open then pauses the game as usual); if the host stops, the
+      joining game returns to its own Courtyard.
+    - Only one player can join, and both computers must run the same
+      version.
+    - To try it over a slow connection on one network, start the joining
+      game with the environment variable ISO_NET_LAG_MS set (for example
+      150) to add that much round-trip delay.
+
+  ONLINE COOP WITH A STEAM FRIEND (EARLY VERSION)
+    Plays like the network game above, but over the internet through Steam:
+    no addresses, ports, join codes or firewall settings (the invite passes
+    the code along for you).
+    - Both players need Steam running and signed in, and the game open.
+    - Host: press "Host on Steam" in the west door's menu. The Steam
+      overlay's invite list opens; pick your friend. "Invite Friend" (or
+      Shift+Tab) opens it again while nobody has joined.
+    - Join: press "Join on Steam" first (so Steam can reach the game), then
+      accept the invite in Steam, or right-click the host in your Steam
+      friends list and choose "Join Game".
+    - The game only connects to Steam when you press one of these buttons,
+      so playing alone never shows up on Steam.
+    - For now the game uses Valve's test app (Spacewar, App ID 480), so
+      while connected Steam shows you as "Playing Spacewar". Accepting an
+      invite while the game is closed would start Spacewar, so open the game
+      first.
+    - Steam play works in the Windows and Linux builds.
+      Keep the files that come with the game beside it: the game needs them
+      for Steam.
+    - Without Steam running, the Steam buttons are greyed out and the menu
+      says why; the network game above still works.
+
+
+SAVES AND SETTINGS
+------------------
+  The game saves by itself, with a backup of the last save: if the file is ever
+  damaged, that is used and the game says so. Saves are in
+    Windows: %APPDATA%\Godot\app_userdata\Stick It to the King (3D prototype)
+    Linux:   ~/.local/share/godot/app_userdata/Stick It to the King (3D prototype)
+  Blood can be turned off in the pause menu; so can camera shake (Video
+  Settings), where you also find quality, display and render scale.
+
+================================================================================
