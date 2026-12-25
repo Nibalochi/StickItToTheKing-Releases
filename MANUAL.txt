@@ -1,6 +1,6 @@
 ================================================================================
                          STICK IT TO THE KING — MANUAL
-                  Version 0.6.1, test release of 25 December 2026
+                  Version 0.7, test release of 25 December 2026
 ================================================================================
 
 IN SHORT
@@ -28,7 +28,8 @@ CONTROLS
   I                     Your pack, and what lies within reach
   Middle-Click          Take up the weapon at your feet; or take a torch, crate,
                         barrel, urn, body or limb, and throw it with a second
-                        click (look higher to throw further)
+                        click (look higher to throw further). From behind your
+                        guard, a torch is laid down instead
   F                     Bind a wound with your cloak: 35% of your health (the
                         King's tabard: 20%) over 3 seconds. The cloak is spent
   Left Shift            Sprint
@@ -83,6 +84,9 @@ THE FIGHT
 
   - The flash of a foe's blade is the moment to parry. White can be blocked;
     red-hot breaks a guard: parry it or dodge.
+  - Only a SHIELD takes all of a heavy blow. Block one with a weapon, or with a
+    torch in your shield hand, and part of it comes through, and it costs half
+    as much breath again.
   - After a block, strike at once: the answer comes quicker than usual.
   - The head hurts most, the body costs him breath, a hurt arm hits weaker, a
     hurt leg walks slower. The same is true of you, though your injuries are
@@ -98,17 +102,31 @@ THE FIGHT
   shoulders and gauntlets the arms, greaves and boots the legs. It is whole,
   then battered, then gone. Hit where he is bare. A shield wears out as well.
 
+  WEIGHT: armour slows you. Leather and cloth cost you nothing, mail a little,
+  full plate with a shield about a fifth of your pace. Your pack shows it over
+  what you wear. Plate turns blades; leather, cloth and mail let some of every
+  blow through.
+
 
 WEAPONS
 -------
   Sword          Quick, even, cuts. The one to learn with.
+  Falchion       Short and broad. Deep cuts in flesh, poor on plate.
   Hand axe       Short. Splits shields.
+  Mace           Short. Batters plate to pieces.
   Dagger         Very quick, very short; in the back it is the worst of all.
   War pick       Goes through plate.
   Flail          Swings part of its blow round a guard.
+  Longsword      Two hands, a longer reach and a harder cut than the sword.
   Spear          Two hands, long. Useless when someone is inside its point.
   Halberd        Two hands, long and heavy, wide swings. Also bad up close.
   Great hammer   Two hands, slow. Ruins armour, floors a tired man.
+
+  TWO WEAPONS: put a second sword, falchion, dagger, flail or hand axe in the
+  OFF HAND slot, where the shield goes, beside another of those. Mix them as you
+  like. The second stroke of a string is the left hand's, and comes sooner; a
+  heavy blow uses both, hits harder and costs more breath. Crossed, they block
+  a little better than one blade, but a heavy still comes through.
 
   You carry a primary and a secondary, and what fits in the pack. A weapon in
   the pack has to be made ready first, which takes a moment. One-handed weapons
@@ -138,9 +156,16 @@ YOUR GEAR
 
   GRADES
     Basic          Everywhere.
-    Steel          From floor 3. Lasts twice as long, 10% better.
-    Gilded         From floor 6, on elites and Vault Guardians, and from bosses.
-                   Lasts three times as long, 15% better.
+    Steel          From floor 3. A little better, lasts 1.4 times as long.
+                   (Leather and cloth: Hardened.)
+    Tempered       Blue. From about floor 7, sooner on elites, and from the
+                   boss of floor 5. 8% better, lasts 1.8 times as long.
+                   (Leather and cloth: Studded.)
+    Black steel    From about floor 11, sooner on elites, and from the boss of
+                   floor 10. 13% better, lasts 2.4 times as long.
+                   (Leather and cloth: Blackened.)
+    Gilded         On elites and Vault Guardians from about floor 11, and from
+                   bosses from floor 15. 18% better, lasts three times as long.
     Named          A boss's own weapon. Each does something of its own.
 
   The fallen leave what they wore and carried, as worn as the fight left it.
@@ -219,7 +244,7 @@ GAME MODES
       are stronger: shoulder plates, red horns, pale wings and more. A fallen
       elite leaves a morsel of food.
     - A fallen boss leaves three RELICS; take one. One time in three he leaves
-      his own weapon too, otherwise something gilded. A stair goes home from
+      his own weapon too, otherwise something better than his floor's. A stair goes home from
       his hall, and another further down.
 
   WHO YOU WILL MEET
@@ -229,7 +254,8 @@ GAME MODES
     Duelist    Parries a steady rhythm. Vary it, and kick him.
     Archer     Runs from you. Use cover, throw things, corner him.
     Warden     War pick, heavy plate, drops a cage. Batter the plate off.
-    Snuffer    Comes out of the dark. Keep a torch lit.
+    Snuffer    Comes out of the dark, and no blade finds it there. Bring a
+               torch, in your hand or laid on the ground.
     Mummer     Vanishes and runs round behind you. Follow the gold dust and the
                bells, and turn.
 
@@ -246,7 +272,8 @@ GAME MODES
       any plate that is not marked.
     - The King's Champion: learns a move you repeat. Mix your blows.
     - The Glutton: runs to a laden table to heal. Break the tables first.
-    - The Lantern-Eater: can only be hurt in firelight.
+    - The Lantern-Eater: can only be hurt in firelight. A torch
+      will do, held or laid by it, but it swallows the flame in a few seconds.
     - The Masquerade: only the real one casts a shadow.
     - The Herald: his planted banner shields him. Cut it down.
     - THE KING comes when all eight have fallen, on the next boss's floor (not
@@ -267,7 +294,8 @@ GAME MODES
     the bottom of the right half. Each has their own tent,
     pack, coins and weapons, looks through their own knight's eyes and locks on
     for themselves. Hand something over by dropping it.
-    - One ordinary enemy at a time goes for each knight.
+    - One ordinary enemy at a time goes for each knight. Ordinary enemies
+      have 30% more health against two; they tire as they do against one.
     - A boss stands 1.6 times as much against two, and holds a grudge: he goes
       for whoever hurt him most of late. Take turns at his back.
     - A player whose HP runs out is DOWNED, not killed. Stand beside them
