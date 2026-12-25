@@ -1,6 +1,6 @@
 ================================================================================
                          STICK IT TO THE KING — MANUAL
-                                 Test release of 24 December 2026
+                                 Test release of 25 December 2026
 ================================================================================
 
 IN SHORT
@@ -58,6 +58,9 @@ GAMEPAD (XBOX / PLAYSTATION)
   D-pad Left / Right    The next foe while locked on
   Start / Options       Pause
   View / Create         Try again
+
+  In menus: D-pad or left stick to move, A (Cross) to choose, B (Circle) to go
+  back. At the west door, A takes hold of the menu there and B lets go of it.
 
   Alone, Player 1 may use a gamepad or the keyboard at any time: the game goes
   by whichever you touched last.
