@@ -1,6 +1,6 @@
 ================================================================================
                          STICK IT TO THE KING — MANUAL
-                                 Test release of 25 December 2026
+                  Version 0.6.1, test release of 25 December 2026
 ================================================================================
 
 IN SHORT
@@ -64,6 +64,11 @@ GAMEPAD (XBOX / PLAYSTATION)
 
   Alone, Player 1 may use a gamepad or the keyboard at any time: the game goes
   by whichever you touched last.
+
+
+YOUR VERSION
+------------
+  The pause menu shows it at the bottom. Please name it when you report a bug.
 
 
 THE FIGHT
@@ -277,6 +282,9 @@ GAME MODES
     - The full-screen blood and winded-fog effects are off in split-screen,
       since they would cover both halves (online, each player sees their own).
 
+    If a pad does nothing after you choose, press one of its buttons: a player
+    whose pad has not been touched yet takes the one he presses.
+
   ONLINE COOP OVER A LOCAL NETWORK (EARLY VERSION)
     Two computers on the same network, each running the same build:
     - Host: press "Host LAN" under "Online Coop" in the west door's
@@ -328,18 +336,23 @@ GAME MODES
     no addresses, ports, join codes or firewall settings (the invite passes
     the code along for you).
     - Both players need Steam running and signed in, and the game open.
-    - Host: press "Host on Steam" in the west door's menu. The Steam
-      overlay's invite list opens; pick your friend. "Invite Friend" (or
-      Shift+Tab) opens it again while nobody has joined.
-    - Join: press "Join on Steam" first (so Steam can reach the game), then
-      accept the invite in Steam, or right-click the host in your Steam
-      friends list and choose "Join Game".
+    - Host: press "Host on Steam" in the west door's menu. A list of your
+      Steam friends opens in the game; press Invite beside a name. Those marked
+      "ready to join" have the game open. "Invite Friend" opens the list again.
+    - Join: press "Join on Steam". The list shows the friends who are hosting
+      and the invites sent to you; press Join. (Accepting an invite in Steam
+      itself works too, once you have pressed "Join on Steam".)
     - The game only connects to Steam when you press one of these buttons,
       so playing alone never shows up on Steam.
     - For now the game uses Valve's test app (Spacewar, App ID 480), so
       while connected Steam shows you as "Playing Spacewar". Accepting an
       invite while the game is closed would start Spacewar, so open the game
       first.
+    - GAMEPAD STOPS WORKING once Steam is on? Steam is using Spacewar's
+      controller setup instead of passing your pad to the game. In Steam, open
+      Settings, Controller, turn off Steam Input for your kind of pad, and start
+      the game again. Keyboard and mouse always work. Playing without the Steam
+      buttons is not affected.
     - Steam play works in the Windows and Linux builds.
       Keep the files that come with the game beside it: the game needs them
       for Steam.
