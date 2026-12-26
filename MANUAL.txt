@@ -1,6 +1,6 @@
 ================================================================================
                          STICK IT TO THE KING — MANUAL
-                  Version 0.9.1, test release of 26 December 2026
+                  Version 0.10, test release of 26 December 2026
 ================================================================================
 
 IN SHORT
@@ -191,10 +191,10 @@ YOUR GEAR
     Steel          From floor 3. A little better, lasts 1.4 times as long.
                    (Leather and cloth: Hardened.)
     Tempered       Blue. From about floor 7, sooner on elites, and from the
-                   boss of floor 5. 8% better, lasts 1.8 times as long.
+                   first bosses. 8% better, lasts 1.8 times as long.
                    (Leather and cloth: Studded.)
     Black steel    From about floor 11, sooner on elites, and from the boss of
-                   floor 10. 13% better, lasts 2.4 times as long.
+                   floor 12. 13% better, lasts 2.4 times as long.
                    (Leather and cloth: Blackened.)
     Gilded         On elites and Vault Guardians from about floor 11, and from
                    bosses from floor 15. 18% better, lasts three times as long.
@@ -264,7 +264,13 @@ GAME MODES
       the table to get at it. Your health carries across floors!
     - The stairwell down is locked: slay the floor's Vault Guardian, take
       the Vault Key it drops, and descend to the next deeper floor. Every
-      5th floor is a boss's hall instead, sealed until the boss falls.
+      3rd floor is a boss's hall instead, sealed until the boss falls.
+    - No two floors are laid out alike: passages turn, narrow and end, and
+      the stone changes past every boss. The deeper you go, the further the
+      rot has got.
+    - A blow that meets no one but a wall, a pillar or the floor springs back
+      off the stone and leaves its mark in it. It costs you nothing but the
+      moment, and the noise: guards hear it.
     - Guards see and hear. An eye over a guard fills as it notices you:
       creep, keep to the dark and stay out of its sight, and a blow in the
       back opens it at once.
