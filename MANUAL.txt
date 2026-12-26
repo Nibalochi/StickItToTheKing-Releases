@@ -1,6 +1,6 @@
 ================================================================================
                          STICK IT TO THE KING — MANUAL
-                  Version 0.9, test release of 26 December 2026
+                  Version 0.9.1, test release of 26 December 2026
 ================================================================================
 
 IN SHORT
@@ -326,8 +326,8 @@ GAME MODES
     the bottom of the right half. Each has their own tent,
     pack, coins and weapons, looks through their own knight's eyes and locks on
     for themselves. Hand something over by dropping it.
-    - One ordinary enemy at a time goes for each knight. Ordinary enemies
-      have 10% more health against two; they tire as they do against one.
+    - With two of you, one more enemy may attack at a time in all. Ordinary
+      enemies have 10% more health against two; they tire as they do against one.
     - A boss has 36% more health against two and tires far later, and holds a
       grudge: he goes for whoever hurt him most of late. Take turns at his back.
     - A player whose HP runs out is DOWNED, not killed. Stand beside them
@@ -339,8 +339,8 @@ GAME MODES
     - Either player can eat a Feast (it heals whoever eats it), take the
       Vault Key, take the stairwell down or enter the courtyard's gate.
     - Mastery is shared: each player earns it for the weapon they hold.
-    - The full-screen blood and winded-fog effects are off in split-screen,
-      since they would cover both halves (online, each player sees their own).
+    - Each half shows its own knight's wounds and helmet. The winded fog is off
+      in split-screen, since it would cover both halves.
 
     If a pad does nothing after you choose, press one of its buttons: a player
     whose pad has not been touched yet takes the one he presses.
