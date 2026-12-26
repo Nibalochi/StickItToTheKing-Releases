@@ -1,6 +1,6 @@
 ================================================================================
                          STICK IT TO THE KING — MANUAL
-                  Version 0.7.1, test release of 25 December 2026
+                  Version 0.9, test release of 26 December 2026
 ================================================================================
 
 IN SHORT
@@ -14,10 +14,13 @@ IN SHORT
 CONTROLS
 --------
   W / A / S / D         Move (W walks where you look)
-  Mouse                 Look. A blow lands where you look: head, body, arms or
-                        legs. The small figure under the aim shows which, and
-                        what armour still guards it
-  Left-Click (tap)      Light blow; tap on for a string of three
+  Mouse                 Look. A blow lands where your weapon goes: head, body,
+                        arms or legs, and over a man on the ground, nowhere.
+                        The small figure under the aim shows what it would
+                        meet: gold where he is bare, grey where armour is
+  Left-Click (tap)      Light blow; tap on for a string of three. A blow that
+                        goes home brings the next one sooner, and the third
+                        hits hardest. A miss, or his guard, slows you
   Left-Click (hold)     Heavy blow: slow, breaks a guard
   Right-Click (hold)    Block. Raise it just as his blade flashes to PARRY
   Space                 Dodge
@@ -30,6 +33,10 @@ CONTROLS
                         barrel, urn, body or limb, and throw it with a second
                         click (look higher to throw further). From behind your
                         guard, a torch is laid down instead
+  Middle-Click (hold)   Raise the weapon in your hand; let go to throw it where
+                        you look. You draw your other weapon and go on. It lies
+                        or sticks where it struck: in the ground, or in the man.
+                        Block, dodge or strike to think better of it
   F                     Bind a wound with your cloak: 35% of your health (the
                         King's tabard: 20%) over 3 seconds. The cloak is spent
   Left Shift            Sprint
@@ -51,7 +58,7 @@ GAMEPAD (XBOX / PLAYSTATION)
   B / Circle            Dodge
   A / Cross             Kick; open the tent, shop or armoury
   Y / Triangle          Your other weapon (held: throw it down)
-  RT / R2               Take up, take, throw
+  RT / R2               Take up, take, throw (held: throw your weapon)
   X / Square            Bind a wound with the cloak
   R3                    Lock on
   D-pad Up (hold)       The map
@@ -96,11 +103,24 @@ THE FIGHT
     foes it bowls them over; off a dais they fall. You can be pushed too: spikes
     make you bleed, and kill you when you are nearly dead and winded.
   - Bleeding is stopped by the cloak, or by eating something.
-  - One foe attacks each knight at a time. They can hit each other.
+  - A guard is held high or low: high leaves the legs open, low the head. You
+    can see which. He moves it after you strike.
+  - A blade that rings off a guard is not lost: look at another part, strike
+    again at once, and it comes round to it. Or block, dodge or kick out of it.
+  - A heavy sweep at the legs floors a man who is swinging, nearly out of
+    breath, or caught from the side. One who stands ready only goes to a knee.
+    Low blows are shorter and cost more breath.
+  - Two foes may come at you at once, and three from floor 6, but never with
+    both blows together: meet one, then the other. They can hit each other.
 
   ARMOUR guards only its own part: helmet the head, breastplate the body,
   shoulders and gauntlets the arms, greaves and boots the legs. It is whole,
   then battered, then gone. Hit where he is bare. A shield wears out as well.
+
+  HELMETS: an open one (leather cap, mail coif, kettle hat, circlet) leaves the
+  face bare: a blow at the head from in front goes past it. A closed one (iron
+  helm, sallet, barbute, great helm) guards the face too, but you look out
+  through its slit. The same is true of theirs.
 
   WEIGHT: armour slows you. Leather and cloth cost you nothing, mail a little,
   full plate with a shield about a fifth of your pace. Your pack shows it over
@@ -115,12 +135,24 @@ WEAPONS
   Hand axe       Short. Splits shields.
   Mace           Short. Batters plate to pieces.
   Dagger         Very quick, very short; in the back it is the worst of all.
-  War pick       Goes through plate.
+  War pick       Brought down like a hammer, beak first. Goes through plate.
   Flail          Swings part of its blow round a guard.
   Longsword      Two hands, a longer reach and a harder cut than the sword.
-  Spear          Two hands, long. Useless when someone is inside its point.
+  Spear          Two hands, long. Thrusts; swept low, it takes the legs. The
+                 best of all to throw. Useless when someone is inside its point.
   Halberd        Two hands, long and heavy, wide swings. Also bad up close.
   Great hammer   Two hands, slow. Ruins armour, floors a tired man.
+
+  A point that kills stays in the man: you work it loose, slowly if you are
+  alone, with a jerk if you are not. Dodge or block to have it out at once.
+
+  THROWN, a weapon strikes the part you looked at. Whatever has a
+  point or an edge goes in and stays in him; maces, flails and hammers batter.
+  A man who has not seen you takes far more. What is thrown is still yours: fetch it.
+
+  A DEAD MAN in your arms (Middle-Click to lift him) is a shield: hold your
+  guard up and he takes blows and arrows from the front, four or so, before
+  he is torn from you. Strike to throw him at someone.
 
   TWO WEAPONS: put a second sword, falchion, dagger, flail or hand axe in the
   OFF HAND slot, where the shield goes, beside another of those. Mix them as you
@@ -148,7 +180,7 @@ YOUR GEAR
 
   THE TENT in the Courtyard holds your CACHE, 10 by 12 blocks, and your bank.
   What is in it is safe. The FREE SET is always there: a sword, a shield, an
-  iron cap, leather boots, a tattered cloak and some bread. It cannot be sold.
+  iron helm, leather boots, a tattered cloak and some bread. It cannot be sold.
 
   THE ARMOURER sells basic weapons, basic armour and finery (looks only). He
   mends anything for up to a quarter of its worth. He buys at a fifth of its
@@ -295,9 +327,9 @@ GAME MODES
     pack, coins and weapons, looks through their own knight's eyes and locks on
     for themselves. Hand something over by dropping it.
     - One ordinary enemy at a time goes for each knight. Ordinary enemies
-      have 30% more health against two; they tire as they do against one.
-    - A boss stands 1.6 times as much against two, and holds a grudge: he goes
-      for whoever hurt him most of late. Take turns at his back.
+      have 10% more health against two; they tire as they do against one.
+    - A boss has 36% more health against two and tires far later, and holds a
+      grudge: he goes for whoever hurt him most of late. Take turns at his back.
     - A player whose HP runs out is DOWNED, not killed. Stand beside them
       for 3 seconds to revive them at 35% HP; the ring over them shows the
       progress. Only when both are down at once do you lose
@@ -394,7 +426,7 @@ SAVES AND SETTINGS
   damaged, that is used and the game says so. Saves are in
     Windows: %APPDATA%\Godot\app_userdata\Stick It to the King (3D prototype)
     Linux:   ~/.local/share/godot/app_userdata/Stick It to the King (3D prototype)
-  Blood can be turned off in the pause menu; so can camera shake (Video
-  Settings), where you also find quality, display and render scale.
+  Blood can be turned off in the pause menu; so can camera movement
+  (sway, steps and shake: Video Settings), where you also find quality, display and render scale.
 
 ================================================================================
