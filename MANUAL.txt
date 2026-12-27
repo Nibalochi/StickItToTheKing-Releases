@@ -1,6 +1,6 @@
 ================================================================================
                          STICK IT TO THE KING — MANUAL
-                  Version 0.10, test release of 26 December 2026
+                  Version 0.11, test release of 27 December 2026
 ================================================================================
 
 IN SHORT
@@ -24,8 +24,8 @@ CONTROLS
   Left-Click (hold)     Heavy blow: slow, breaks a guard
   Right-Click (hold)    Block. Raise it just as his blade flashes to PARRY
   Space                 Dodge
-  E                     Kick; also opens your tent, and the armourer's shop and
-                        armoury, when you stand at them
+  E                     Kick; also uses what you stand at: your tent, the
+                        armourer's shop, his mirror, doors, gates and stairs
   V                     Your other weapon. Kept down, the one you put away is
                         thrown to the floor
   I                     Your pack, and what lies within reach
@@ -46,7 +46,7 @@ CONTROLS
   H                     Show or hide the controls on the screen
   R                     Try again (in the labyrinth: wake at the stairs)
   Enter                 On to the next duel
-  Esc                   Pause: sound, blood, video, back to the Courtyard
+  Esc                   Pause: settings, back to the Courtyard
 
 GAMEPAD (XBOX / PLAYSTATION)
 ----------------------------
@@ -68,7 +68,7 @@ GAMEPAD (XBOX / PLAYSTATION)
   View / Create         Try again
 
   In menus: D-pad or left stick to move, A (Cross) to choose, B (Circle) to go
-  back. At the west door, A takes hold of the menu there and B lets go of it.
+  back. A also opens the door, gate or stairs you stand at; B leaves.
 
   Alone, Player 1 may use a gamepad or the keyboard at any time: the game goes
   by whichever you touched last.
@@ -203,7 +203,8 @@ YOUR GEAR
   The fallen leave what they wore and carried, as worn as the fight left it.
   Smash a weapon rack or an armour stand for something basic.
 
-  THE ARMOURY beside him: your face (ten, all free), plume and other finery.
+  THE ARMOURY beside him: your face, hair and beard (all free), plume and
+  other finery.
 
 
 FALLING, AND GETTING HOME
@@ -228,7 +229,10 @@ GAME MODES
     you to parry. A checklist at the top left goes through the fight and hides
     once you have done it all. You cannot die here.
     - Your tent: cache, bank and free set. The second tent is Player 2's.
-    - The armourer at the grindstone, and the armoury beside him.
+    - The armourer at the grindstone, and the armoury beside him. Its mirror
+      sets how you look (face, hair, beard and hair colour are free); there you
+      can hide your helmet or all your armour (hidden, it is still worn, and a
+      helmet still narrows your sight).
     - The great west door: the duels and co-op.
     - The gate in the far wall: the Endless Labyrinth.
     - The fountain heals. The green-cloaked sage teaches in parables.
@@ -247,7 +251,7 @@ GAME MODES
     (the button appears once it is unlocked, and the unlock is saved).
 
   ENDLESS MODULAR LABYRINTH (THE GATE)
-    Step up to the gate in the courtyard's far wall to
+    Open the gate in the courtyard's far wall (E) to
     enter an endless procedural labyrinth:
     - Share a SEED (or use the DAILY seed) to race the exact same floors
       against friends using the live STOPWATCH & per-floor splits.
@@ -263,7 +267,7 @@ GAME MODES
       already above 50%) hides under the food tables of feast halls: break
       the table to get at it. Your health carries across floors!
     - The stairwell down is locked: slay the floor's Vault Guardian, take
-      the Vault Key it drops, and descend to the next deeper floor. Every
+      the Vault Key it drops, and take the stairs (E) to the next floor. Every
       3rd floor is a boss's hall instead, sealed until the boss falls.
     - No two floors are laid out alike: passages turn, narrow and end, and
       the stone changes past every boss. The deeper you go, the further the
@@ -271,6 +275,9 @@ GAME MODES
     - A blow that meets no one but a wall, a pillar or the floor springs back
       off the stone and leaves its mark in it. It costs you nothing but the
       moment, and the noise: guards hear it.
+    - It is dark between the fires. Your eyes get used to it in a few moments;
+      a fire you come to dazzles you again.
+    - Barrels, crates and tabards break only where your weapon meets them.
     - Guards see and hear. An eye over a guard fills as it notices you:
       creep, keep to the dark and stay out of its sight, and a blow in the
       back opens it at once.
@@ -344,6 +351,8 @@ GAME MODES
       brings a downed partner back up.
     - Either player can eat a Feast (it heals whoever eats it), take the
       Vault Key, take the stairwell down or enter the courtyard's gate.
+    - You choose together: each picks an Oath at the stairs, and each steps
+      onto the relic they want after a boss. If you differ, a coin decides.
     - Mastery is shared: each player earns it for the weapon they hold.
     - Each half shows its own knight's wounds and helmet. The winded fog is off
       in split-screen, since it would cover both halves.
@@ -432,7 +441,9 @@ SAVES AND SETTINGS
   damaged, that is used and the game says so. Saves are in
     Windows: %APPDATA%\Godot\app_userdata\Stick It to the King (3D prototype)
     Linux:   ~/.local/share/godot/app_userdata/Stick It to the King (3D prototype)
-  Blood can be turned off in the pause menu; so can camera movement
-  (sway, steps and shake: Video Settings), where you also find quality, display and render scale.
+  Settings, in the pause menu, has two tabs. VIDEO: quality, shadows and
+  how far off they are drawn, edge smoothing, ambient occlusion, surface detail, heat shimmer, display, frame limit, render scale, bloom, how your eyes get used
+  to the dark, camera movement, brightness, field of view and blood. AUDIO:
+  music, blows, fires and menus, each as loud as you like.
 
 ================================================================================
