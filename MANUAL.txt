@@ -1,6 +1,6 @@
 ================================================================================
                          STICK IT TO THE KING — MANUAL
-                  Version 0.11, test release of 27 December 2026
+                  Version 0.12, test release of 27 December 2026
 ================================================================================
 
 IN SHORT
@@ -33,14 +33,15 @@ CONTROLS
                         barrel, urn, body or limb, and throw it with a second
                         click (look higher to throw further). From behind your
                         guard, a torch is laid down instead
-  Middle-Click (hold)   Raise the weapon in your hand; let go to throw it where
-                        you look. You draw your other weapon and go on. It lies
-                        or sticks where it struck: in the ground, or in the man.
-                        Block, dodge or strike to think better of it
+  Right-Click (hold)    Raise the weapon in your hand; let the middle button go
+    + Middle-Click      to throw it where you look. You draw your other weapon
+                        and go on. It lies or sticks where it struck: in the
+                        ground, or in the man. Let go of your block first,
+                        dodge or strike to think better of it
   F                     Bind a wound with your cloak: 35% of your health (the
                         King's tabard: 20%) over 3 seconds. The cloak is spent
   Left Shift            Sprint
-  C (hold)              Creep: slow and nearly silent
+  Ctrl (hold)           Crouch: you creep, slow and nearly silent
   Q  /  Tab             Lock on to a foe  /  the next one
   M (hold)              The map
   H                     Show or hide the controls on the screen
@@ -58,7 +59,8 @@ GAMEPAD (XBOX / PLAYSTATION)
   B / Circle            Dodge
   A / Cross             Kick; open the tent, shop or armoury
   Y / Triangle          Your other weapon (held: throw it down)
-  RT / R2               Take up, take, throw (held: throw your weapon)
+  RT / R2               Take up, take, throw what you carry
+  LB + RT / L1 + R2     Raise your weapon; let RT (R2) go to throw it
   X / Square            Bind a wound with the cloak
   R3                    Lock on
   D-pad Up (hold)       The map
@@ -162,8 +164,10 @@ WEAPONS
 
   You carry a primary and a secondary, and what fits in the pack. A weapon in
   the pack has to be made ready first, which takes a moment. One-handed weapons
-  go with a shield. A worn weapon grows dull but never breaks. With nothing in
-  your hands you still have fists and boots.
+  go with a shield. A worn weapon grows dull but never breaks. You can see it:
+  its edge is notched and its steel scratched and dark, and armour shows its
+  dents and tears the same way. Blood stays on a blade till you wipe it on the
+  stairs. With nothing in your hands you still have fists and boots.
 
   Using a weapon earns MASTERY with it: at 300 and 800 points you are back on
   your guard a little sooner after a swing.
