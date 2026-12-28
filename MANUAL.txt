@@ -1,6 +1,6 @@
 ================================================================================
                          STICK IT TO THE KING — MANUAL
-                  Version 0.12.1, test release of 27 December 2026
+                  Version 0.13.0, test release of 28 December 2026
 ================================================================================
 
 IN SHORT
@@ -28,7 +28,8 @@ CONTROLS
                         armourer's shop, his mirror, doors, gates and stairs
   V                     Your other weapon. Kept down, the one you put away is
                         thrown to the floor
-  I                     Your pack, and what lies within reach
+  I                     Your pack, and what lies about you, a small room's
+                        breadth
   Middle-Click          Take up the weapon at your feet; or take a torch, crate,
                         barrel, urn, body or limb, and throw it with a second
                         click (look higher to throw further). From behind your
@@ -42,7 +43,12 @@ CONTROLS
                         King's tabard: 20%) over 3 seconds. The cloak is spent
   Left Shift            Sprint
   Ctrl (hold)           Crouch: you creep, slow and nearly silent
-  Q  /  Tab             Lock on to a foe  /  the next one
+  Q  /  Tab             Lock on to a foe  /  the next one. Locked on, the
+                        mouse picks what you aim at: up for his head, down for
+                        a leg, sideways for an arm. Your blows go for it until
+                        you pick another. Sweep on past his arm and you are on
+                        the next foe on that side; Tab goes the way the mouse
+                        last went
   M (hold)              The map
   H                     Show or hide the controls on the screen
   R                     Try again (in the labyrinth: wake at the stairs)
@@ -88,6 +94,11 @@ THE FIGHT
   you stop. At nothing you are WINDED: your guard drops and you can be floored.
   The same goes for them. A winded foe is the moment for a heavy blow.
 
+  Beside the flasks stand your gold (and what this run has brought, which you
+  could still lose), what the things in your pack would sell for, the cloak or
+  King's tabard on your back (an outline once it is spent), and on a locked
+  floor the Vault Key: an outline till you have it.
+
   Light beats a slow heavy.  A block stops a light.  A heavy or a kick opens a
   block.  A parry or a dodge beats a heavy.
 
@@ -104,6 +115,8 @@ THE FIGHT
   - A kick wounds nobody, but it pushes. Onto wall spikes it kills; into other
     foes it bowls them over; off a dais they fall. You can be pushed too: spikes
     make you bleed, and kill you when you are nearly dead and winded.
+    The leg needs a moment before the next one, and a foe you kicked just now
+    stands braced for another.
   - Bleeding is stopped by the cloak, or by eating something.
   - A guard is held high or low: high leaves the legs open, low the head. You
     can see which. He moves it after you strike.
@@ -114,6 +127,20 @@ THE FIGHT
     Low blows are shorter and cost more breath.
   - Two foes may come at you at once, and three from floor 6, but never with
     both blows together: meet one, then the other. They can hit each other.
+  - Walking away is no rest. A foe steps in and out before you, cuts off your
+    way, and runs after you if you only back off; stop to breathe while he has
+    more breath than you, and he comes. Turn him with a guard, a kick or a wall.
+  - One who has to wait his turn may take up a crate, a barrel or an urn and
+    heave it at you. It is over his head a moment first: step aside, or strike
+    him and he drops it.
+  - While one keeps you busy, one further back may throw a STONE. You see it
+    come up behind his ear. It hurts little, but it costs you breath and shakes
+    a heavy blow out of your hands. Block it, or step aside.
+  - They WORK TOGETHER, and call to each other as they begin (white strokes by
+    his head). A shield comes in with a spear at its shoulder; a bruiser makes
+    the opening and a quick man takes it; one steps out of an archer's line as
+    he looses; two quick ones take you from either hand. Break it up: kick one
+    into the other, or bring down the one who leads.
 
   ARMOUR guards only its own part: helmet the head, breastplate the body,
   shoulders and gauntlets the arms, greaves and boots the legs. It is whole,
@@ -132,6 +159,13 @@ THE FIGHT
 
 WEAPONS
 -------
+  Your hands tell you what a blow came to. On plate an edge skids off, a point
+  slides aside, an axe stops dead and shakes, a hammer rings back: strike where
+  he is bare, or with what ruins plate. In flesh a point or an axe goes in and
+  stays a moment. The figure under your aim shows the same, and each weapon's
+  card in your pack says how it meets plate and flesh. A heavy blow being drawn
+  burns up the blade: at its brightest it is ready.
+
   Sword          Quick, even, cuts. The one to learn with.
   Falchion       Short and broad. Deep cuts in flesh, poor on plate.
   Hand axe       Short. Splits shields.
@@ -155,6 +189,14 @@ WEAPONS
   A DEAD MAN in your arms (Middle-Click to lift him) is a shield: hold your
   guard up and he takes blows and arrows from the front, four or so, before
   he is torn from you. Strike to throw him at someone.
+
+  THE BOW takes both hands, and a QUIVER in the OFF HAND slot, where the
+  shield goes. Hold Left-Click (RB / R1) to draw, let go to shoot: the further
+  it is drawn the harder and straighter it strikes. Holding it drawn costs
+  breath; your block lets it down. A quiver holds ten arrows and the number
+  stands beside your flasks. The armourer sells bows and empty quivers but no
+  arrows: smash weapon racks and search dead archers, some have a few. What
+  you find goes into the quiver you wear.
 
   TWO WEAPONS: put a second sword, falchion, dagger, flail or hand axe in the
   OFF HAND slot, where the shield goes, beside another of those. Mix them as you
@@ -189,6 +231,7 @@ YOUR GEAR
   THE ARMOURER sells basic weapons, basic armour and finery (looks only). He
   mends anything for up to a quarter of its worth. He buys at a fifth of its
   worth, less if it is worn, and never pays more than 60 coins.
+    Gold, silver and jewels are of no use but to him: he pays their full worth.
 
   GRADES
     Basic          Everywhere.
@@ -203,6 +246,8 @@ YOUR GEAR
     Gilded         On elites and Vault Guardians from about floor 11, and from
                    bosses from floor 15. 18% better, lasts three times as long.
     Named          A boss's own weapon. Each does something of its own.
+  The better a thing is, the more it gleams. From tempered up it glints where
+  it lies, so you can tell it from across a room.
 
   The fallen leave what they wore and carried, as worn as the fight left it.
   Smash a weapon rack or an armour stand for something basic.
@@ -267,6 +312,9 @@ GAME MODES
       corridor sentries). Archers kite away and loose arrows: evade, or close
       the distance. Break line-of-sight around walls and stone pillars so
       they must investigate your last known position.
+    - A guard who has seen you takes a breath and CALLS THE OTHERS (orange
+      strokes by his head): all within ten meters know where you are, half as
+      far through a wall. Bring him down before he has called, and nobody comes.
     - The King's Feast (roast turkey: restores +50% max HP, or full HP if
       already above 50%) hides under the food tables of feast halls: break
       the table to get at it. Your health carries across floors!
@@ -282,19 +330,51 @@ GAME MODES
     - It is dark between the fires. Your eyes get used to it in a few moments;
       a fire you come to dazzles you again.
     - Barrels, crates and tabards break only where your weapon meets them.
+    - On one floor of every three there is a small ROOM BEHIND A BRICKED-UP
+      ARCH. The torch beside it gives it away: its flame leans in the draught.
+      Strike the bricks until they fall. There is no light in there: bring the
+      torch. You never need what is inside, but it is always good.
+    - THINGS OF WORTH stand on tables and altars: goblets, plates, chalices.
+      Carry them home in your pack and sell them. Coffins and strongboxes may
+      hold jewels. So may a knight who came this far before you and died: you
+      will seldom meet one, and he has been robbed of all else.
+    - The black barrels with a flame on them hold OIL for the fires. Broken, or
+      thrown, one leaves a pool that any flame or a spark from your steel sets
+      alight. Thrown at a fire, it goes up, and everyone near it with it. Fire
+      burns you as well as them.
+    - TRAPS from floor 2. A plate in the floor clicks before its spikes come up.
+      A great blade swings from wall to wall: it does not stop. Go when it has
+      passed. A wire across the way lets go a ram on chains, or bolts from slits
+      in the wall. Creep, and you step over it; a dodge goes over it too, and a
+      low blow or something thrown springs it from a distance. The guards know
+      where the traps are, so knock them in.
     - Guards see and hear. An eye over a guard fills as it notices you:
       creep, keep to the dark and stay out of its sight, and a blow in the
       back opens it at once.
-    - At each stairwell you may swear an OATH for the next floor (raise no
-      guard, slay every foe, be quick, eat nothing, swap no weapon). Keep it
-      and it pays coins and a blessing: Might (damage), Vigour (health) or
-      Ward (damage taken), for the rest of the run.
+    - At each stairwell you may swear an OATH for the next floor: four of
+      sixteen are offered (raise no guard, never dodge, wear no helmet, fell
+      two foes who never saw you...). Keep it
+      and it pays coins and a blessing, for the rest of the run: Might
+      (damage), Vigour (health), Ward (damage taken), Wind and Breath
+      (stamina), Wrath (heavy blows), Fleet Foot, Shadow (foes see and hear
+      you from less far), Iron (gear wears slower), the Red Cup (health for
+      each foe felled), Fortune (coins) or, rarely, a Second Life. The first
+      five stacks of a blessing count in full, up to ten more by half. Each
+      cuts a glowing rune into your weapon, and it flares as it works.
     - From floor 6 some guards are ELITES. What they wear tells you how they
       are stronger: shoulder plates, red horns, pale wings and more. A fallen
       elite leaves a morsel of food.
     - A fallen boss leaves three RELICS; take one. One time in three he leaves
-      his own weapon too, otherwise something better than his floor's. A stair goes home from
-      his hall, and another further down.
+      his own weapon too, otherwise something better than his floor's. A stair
+      goes home from his hall, and another further down.
+    - THE LAUNDRY LIFT beside those stairs opens when he falls. Press E before
+      it to open a store of your own, 10 by 10 blocks. What you lay in it is
+      safe, whatever becomes of you further down, and you find it again in
+      every boss's hall and at the lift by the labyrinth's gate in the
+      courtyard. Nothing goes from it to your tent by itself.
+      SELL ALL turns it into gold, at the armourer's prices and straight into
+      your bank. Each knight has his own. On the Daily Seed you can take out
+      only what you laid in on that run.
 
   WHO YOU WILL MEET
     Striker    Presses in strings and tires himself. Block it out, then hit.
@@ -308,26 +388,69 @@ GAME MODES
     Mummer     Vanishes and runs round behind you. Follow the gold dust and the
                bells, and turn.
 
+    LOOK AT HIS FACE. It tells you what sort of man he is, before the first
+    blow, and so does the word by his name when you lock on to him:
+    Angry      Comes on harder, and hardly guards himself. Meet him, and hit.
+    Frightened Keeps his distance. Hurt, he runs for help: do not let him go.
+    Sly        Goes round you for your back. Turn with him, or stand to a wall.
+    Weary      Is soon out of breath. Block a little, and he stands open.
+
+  WHOSE FLOORS THESE ARE
+    The floors down to a boss are his, and named after him. The walls and
+    the guards tell you who waits below: shackles for the Gaoler, hams for
+    the Glutton, lanterns gone dark for the Lantern-Eater. Learn to beat his
+    guards and you know half of how to beat him.
+
+  BEASTS
+    Hound      From floor 4, lying by the guards. It smells you in the dark.
+               Nose up, it is looking for you; then it barks, and the guards
+               hear. Take its spring on your guard and it is thrown back.
+               Or step off its lane: it skids past, open. If it has you
+               down, tap attack: thrown off, it is hurt worse than you were.
+               Throw it meat, a ham or a severed limb, and it eats.
+    Spider     From floor 7, on the ceiling in the dark. Grit falls first.
+               Get off the ring under it. Its web comes down a marked lane;
+               tap attack to tear it. It keeps away from a torch in your
+               hand, a torch burns any web, and one thrown at it burns it.
+
   BOSSES
     A red mark on the floor is where a blow will land; its fill is the time
     you have left. A boss is never floored or thrown. His armour comes off in
     stages, and where it is off he is hurt more. Falling for his weakness costs
     him the most breath:
-    - The Castellan: a wall from the front. Get round behind.
-    - The Headsman: strike a bell to lift his sentence.
+    - What has hold of you lets go if you pull: tap attack until the ring round
+      your aim is full. A partner's blows help.
+    - The Castellan: a wall from the front. Get round behind, or stand before a
+      column when he rushes: each one he runs into cracks his shield, and the
+      third breaks it. Then he throws off his armour and whirls his mace: walk
+      out of the ring, and strike while he is dizzy.
+    - The Headsman: strike a bell to lift his sentence. When it runs out he
+      reaches for you: dodge out of the ring. Caught, you are dragged to his
+      block. Break free before the axe falls, and it sticks there.
     - The Gaoler: blows from behind knock keys off; a key frees a prisoner to
-      fight for you. At half health spikes rise under half the floor at a
+      fight for you. Dodge his hook, or he shackles you to an iron ball: three
+      blows break it. Or lead the chain across his path, round a column if you
+      can: he falls over it. At half health spikes rise under half the floor at a
       time: the marked plates rattle for a second and a half first. Step to
       any plate that is not marked.
     - The King's Champion: learns a move you repeat. Mix your blows.
-    - The Glutton: runs to a laden table to heal. Break the tables first.
-    - The Lantern-Eater: can only be hurt in firelight. A torch
-      will do, held or laid by it, but it swallows the flame in a few seconds.
+    - The Glutton: runs to a laden table to heal. Break the tables first. Or
+      spoil the food: spill oil over a table or hold a torch to it, and he is
+      sick on what he eats.
+    - The Lantern-Eater: it can only be hurt in firelight. A torch will do,
+      held or laid by it, but it swallows the flame in a few seconds. Now and
+      then it climbs and drops from the ceiling on the violet ring. Leave the
+      ring, or stand in firelight, and it lies open. Swallowed, turn to the
+      one light in there and cut it, three times.
     - The Masquerade: only the real one casts a shadow.
-    - The Herald: his planted banner shields him. Cut it down.
+    - The Herald: his planted banner heals him. Cut it down. Or kick him out
+      of its ring and pull the banner up yourself: its ring then heals you,
+      until he wins it back.
     - THE KING comes when all eight have fallen, on the next boss's floor (not
       on the Daily Seed). Keep off the ground he marks; when he has finished,
-      his sword is stuck.
+      his sword is stuck. He calls on his fallen servants, one move of each;
+      then he is short of breath. From half his health the hall breaks: keep
+      out of the holes, and lead him under a falling column.
 
   SPLIT-SCREEN COOP (TWO PLAYERS, ONE SCREEN)
     Pick a coop option at the bottom of the west door's menu:
@@ -336,9 +459,8 @@ GAME MODES
       Player 1 on the gamepad, Player 2 on keyboard and mouse.
     - "Coop: Two Gamepads": Player 1 uses the first gamepad, Player 2 the
       second. The keyboard and mouse then only work the menus.
-    Coop starts in the Courtyard and stays on in every mode (Duels and
-    the Endless Labyrinth) until you pick
-    "Solo (End Coop)". The screen splits down the middle: Player 1 on the
+    Coop starts in the Courtyard and stays on in every mode (Duels and the
+    Endless Labyrinth) until you pick "Solo (End Coop)". The screen splits down the middle: Player 1 on the
     left, Player 2 (gold sash) on the right, with Player 2's vitals card at
     the bottom of the right half. Each has their own tent,
     pack, coins and weapons, looks through their own knight's eyes and locks on
