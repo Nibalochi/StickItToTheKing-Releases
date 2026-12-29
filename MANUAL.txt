@@ -1,6 +1,6 @@
 ================================================================================
                          STICK IT TO THE KING — MANUAL
-                  Version 0.13.1, test release of 28 December 2026
+                  Version 0.14.0, test release of 29 December 2026
 ================================================================================
 
 IN SHORT
@@ -23,6 +23,9 @@ CONTROLS
                         hits hardest. A miss, or his guard, slows you
   Left-Click (hold)     Heavy blow: slow, breaks a guard
   Right-Click (hold)    Block. Raise it just as his blade flashes to PARRY
+  Right-Click (hold)    Strike with what you block with. A shield BASHES;
+    + Left-Click        a torch goes in his face; anything else shoves him
+                        back. Keep the left button down for a heavy instead
   Space                 Dodge
   E                     Kick; also uses what you stand at: your tent, the
                         armourer's shop, his mirror, doors, gates and stairs
@@ -62,6 +65,7 @@ GAMEPAD (XBOX / PLAYSTATION)
                         legs, sideways for the arms; a flick picks the next foe
   RB / R1               Tap: light blow. Hold: heavy blow
   LB or LT / L1 or L2   Block, or parry at the flash
+  LB + RB / L1 + R1     Bash, or shove, from behind your block
   B / Circle            Dodge
   A / Cross             Kick; open the tent, shop or armoury
   Y / Triangle          Your other weapon (held: throw it down)
@@ -102,12 +106,40 @@ THE FIGHT
   Light beats a slow heavy.  A block stops a light.  A heavy or a kick opens a
   block.  A parry or a dodge beats a heavy.
 
+  SEE WHAT HE IS DOING. A foe is always at one of four things, and each has an
+  answer that never fails:
+
+    What you see                  What always works
+    Weapon or shield across him:  Kick him open, or beat it down with a heavy.
+      he is on his guard            Then he stands open for a second or so
+    Weapon drawn back, glowing    Any light blow that reaches him stops it. Or
+      red: a heavy is coming        dodge, or parry
+    Weapon drawn back, white:     Block, then hit back at once. Or parry. Once
+      quick blows are coming        it flashes, a light of yours cannot stop it
+    Weapon hanging, breathing     Anything. He takes three blows, then he finds
+      hard: he is open              his feet again
+
+  He plays by the same rules. Draw a heavy too close to him and he hits you with
+  a light first. Hit him with one light after another and his guard comes up,
+  and he pays back at once what rings off it. Hide behind your guard and you get
+  a boot or a heavy. What he will do next you cannot know; what beats it you
+  can. Further down they are quicker about it and stand open for less.
+  (Archers with a bow, beasts and bosses have ways of their own.)
+
   - The flash of a foe's blade is the moment to parry. White can be blocked;
     red-hot breaks a guard: parry it or dodge.
   - Only a SHIELD takes all of a heavy blow. Block one with a weapon, or with a
     torch in your shield hand, and part of it comes through, and it costs half
     as much breath again.
-  - After a block, strike at once: the answer comes quicker than usual.
+  - After a block, let go of it and strike at once: the answer comes quicker
+    than usual.
+  - BLOCK AND STRIKE. The shield bash crushes a little, breaks off the heavy
+    blow he is drawing and drives him back a step; on his raised guard he
+    holds, but it costs him breath. Your own guard is up till the shield goes
+    forward. A two-handed weapon's shaft shoves him back to the distance it
+    fights best at; two crossed weapons or a bare hand shove him a step. Those
+    wound nobody and stop no heavy blow. A torch burns him and makes him flinch.
+    A kick is still what opens a guard and sends him flying.
   - The head hurts most, the body costs him breath, a hurt arm hits weaker, a
     hurt leg walks slower. The same is true of you, though your injuries are
     milder and pass.
@@ -116,7 +148,8 @@ THE FIGHT
     foes it bowls them over; off a dais they fall. You can be pushed too: spikes
     make you bleed, and kill you when you are nearly dead and winded.
     The leg needs a moment before the next one, and a foe you kicked just now
-    stands braced for another.
+    stands braced for another, unless he has his guard up: that a kick always
+    opens.
   - Bleeding is stopped by the cloak, or by eating something.
   - A guard is held high or low: high leaves the legs open, low the head. You
     can see which. He moves it after you strike.
@@ -125,7 +158,7 @@ THE FIGHT
   - A heavy sweep at the legs floors a man who is swinging, nearly out of
     breath, or caught from the side. One who stands ready only goes to a knee.
     Low blows are shorter and cost more breath.
-  - Two foes may come at you at once, and three from floor 6, but never with
+  - Two foes may come at you at once, and three from floor 10, but never with
     both blows together: meet one, then the other. They can hit each other.
   - Walking away is no rest. A foe steps in and out before you, cuts off your
     way, and runs after you if you only back off; stop to breathe while he has
@@ -153,31 +186,69 @@ THE FIGHT
 
   WEIGHT: armour slows you. Leather and cloth cost you nothing, mail a little,
   full plate with a shield about a fifth of your pace. Your pack shows it over
-  what you wear. Plate turns blades; leather, cloth and mail let some of every
-  blow through.
+  what you wear.
+
+
+THE RIGHT BLOW
+--------------
+  Every blow is a CUT, a POINT or a CRUSHING blow, and all armour is PADDING
+  (cloth and leather), MAIL or PLATE. Each blow is best against one of them,
+  fair against another and wasted on the third:
+
+                 Padding       Mail          Plate
+    Cut          best          wasted        fair
+    Point        fair          best          wasted
+    Crushing     wasted        fair          best
+
+  So a cut beats padding, a point beats mail, a crushing blow beats plate. The
+  right blow fells a man in three or four, a fair one in five or six, the wrong
+  one in nine or more. The same is true of what you wear, though it is made to
+  your measure and lets less through.
+
+  - A cut bleeds. A point goes deep. A crushing blow takes his breath.
+  - Most weapons have one kind of light blow and another of heavy: hold for the
+    other. Those with only one are better at it.
+  - No weapon is useless. Strike where he wears nothing, get behind him, wind
+    him, or kick him onto something sharp.
+  - YOUR WEAPON SHOWS IT. The wrong one is thrown about in your hands: an edge
+    catches and rattles in mail, a point slides off plate, a hammer sinks dead
+    into padding. The right one drives on through. The figure under your aim
+    breaks out in gold for the right blow and shows a cross for the wrong one,
+    and you can hear the difference.
+  - Over your pack stand three marks, CUT, POINT and CRUSH: lit when something
+    you carry will do it. A shield counts for crushing, a little.
+  - FIRE is best against padding, and spiders hate it.
 
 
 WEAPONS
 -------
-  Your hands tell you what a blow came to. On plate an edge skids off, a point
-  slides aside, an axe stops dead and shakes, a hammer rings back: strike where
-  he is bare, or with what ruins plate. In flesh a point or an axe goes in and
-  stays a moment. The figure under your aim shows the same, and each weapon's
-  card in your pack says how it meets plate and flesh. A heavy blow being drawn
-  burns up the blade: at its brightest it is ready.
+  What the light blow does / what the heavy one does:
 
-  Sword          Quick, even, cuts. The one to learn with.
-  Falchion       Short and broad. Deep cuts in flesh, poor on plate.
-  Hand axe       Short. Splits shields.
-  Mace           Short. Batters plate to pieces.
-  Dagger         Very quick, very short; in the back it is the worst of all.
-  War pick       Brought down like a hammer, beak first. Goes through plate.
-  Flail          Swings part of its blow round a guard.
-  Longsword      Two hands, a longer reach and a harder cut than the sword.
-  Spear          Two hands, long. Thrusts; swept low, it takes the legs. The
-                 best of all to throw. Useless when someone is inside its point.
-  Halberd        Two hands, long and heavy, wide swings. Also bad up close.
-  Great hammer   Two hands, slow. Ruins armour, floors a tired man.
+  Sword          Cut / point. Quick, one hand, one man at a time. A low heavy
+                 still cuts. The one to learn with.
+  Falchion       Cut / cut. Short and broad. What it cuts bleeds worst.
+                 Against plate a sword does better.
+  Hand axe       Cut / crush (the back of it). Short. Splits shields.
+  Mace           Crush / crush. Short. Wrecks armour fastest.
+  Dagger         Point / point. Very quick, very short. From behind, or on a
+                 winded man, armour does not help him.
+  War pick       Crush / point. The hammer side, then the beak, and that goes
+                 through plate as well.
+  Flail          Crush / crush. Swings part of its blow round a guard.
+  Longsword      Cut / crush. Two hands, a longer reach. Its light blows take
+                 two men side by side; for the heavy he takes it by the blade
+                 and strikes with the hilt.
+  Spear          Point / cut. Two hands, the longest. The heavy is a wide sweep
+                 with the edge of its head, and so are its low blows. The best
+                 of all to throw. Useless when someone is inside its point.
+  Halberd        Point / crush. Two hands, long and heavy. The spike, then the
+                 whole head coming down, which takes limbs off. Bad up close.
+  Great hammer   Crush / crush. Two hands, slow, and hits hardest of
+                 all. Floors a tired man.
+  Bow            Point.
+
+  In flesh a point or an axe goes in and stays a moment. A heavy blow being
+  drawn burns up the blade: at its brightest it is ready.
 
   A point that kills stays in the man: you work it loose, slowly if you are
   alone, with a jerk if you are not. Dodge or block to have it out at once.
@@ -235,22 +306,24 @@ YOUR GEAR
 
   GRADES
     Basic          Everywhere.
-    Steel          From floor 3. A little better, lasts 1.4 times as long.
+    Steel          From floor 4. A little better, lasts 1.4 times as long.
                    (Leather and cloth: Hardened.)
-    Tempered       Blue. From about floor 7, sooner on elites, and from the
+    Tempered       Blue. From about floor 9, sooner on elites, and from the
                    first bosses. 8% better, lasts 1.8 times as long.
                    (Leather and cloth: Studded.)
-    Black steel    From about floor 11, sooner on elites, and from the boss of
+    Black steel    From about floor 14, sooner on elites, and from the boss of
                    floor 12. 13% better, lasts 2.4 times as long.
                    (Leather and cloth: Blackened.)
-    Gilded         On elites and Vault Guardians from about floor 11, and from
+    Gilded         On elites and Vault Guardians from about floor 14, and from
                    bosses from floor 15. 18% better, lasts three times as long.
     Named          A boss's own weapon. Each does something of its own.
   The better a thing is, the more it gleams. From tempered up it glints where
   it lies, so you can tell it from across a room.
 
   The fallen leave what they wore and carried, as worn as the fight left it.
-  Smash a weapon rack or an armour stand for something basic.
+  Smash a weapon rack or an armour stand for something basic. The rack by
+  the stairs you came down always has a weapon for a kind of blow (cut, point
+  or crush) you carry nothing for.
 
   THE ARMOURY beside him: your face, hair and beard (all free), plume and
   other finery.
@@ -351,6 +424,16 @@ GAME MODES
     - Guards see and hear. An eye over a guard fills as it notices you:
       creep, keep to the dark and stay out of its sight, and a blow in the
       back opens it at once.
+    - Guards start AT EASE: weapon on the shoulder, spear upright. They stroll,
+      stop to talk to each other, and see little at their sides. Some walk
+      through several rooms, so look behind you.
+    - A knight who stands still or creeps is harder to see than one who walks,
+      and one who runs is easiest. Tall furniture hides you; a table does if
+      you creep or keep still.
+    - A guard who comes upon a body, broken furniture or a light put out goes
+      to look, calls the others near, and searches round about. For a minute
+      they are ON GUARD: they see wider and further, and are sure of it
+      sooner. Carry a body out of their way, or do not leave one.
     - At each stairwell you may swear an OATH for the next floor: four of
       sixteen are offered (raise no guard, never dodge, wear no helmet, fell
       two foes who never saw you...). Keep it
@@ -377,12 +460,32 @@ GAME MODES
       only what you laid in on that run.
 
   WHO YOU WILL MEET
-    Striker    Presses in strings and tires himself. Block it out, then hit.
-    Spearman   Keeps you at the point. Get inside it, or go for the legs.
-    Bruiser    Great hammer, bare head. Dodge past him.
-    Duelist    Parries a steady rhythm. Vary it, and kick him.
+    (Each wears one kind of armour, always. The first three are there from
+    the start; bruisers come from floor 2, wardens and duelists from 4,
+    shield-bearers from 3, snuffers and scullions from 5, berserkers from 6, mummers from 7,
+    halberdiers from 8 and fallen knights from 9; on the way down to the boss
+    they belong to, sooner. See WHOSE FLOORS THESE ARE.)
+    Striker    MAIL. Mostly quick blows, in strings, and tires himself. Block it
+               out, then hit. Points.
+    Spearman   PADDING. Keeps you at the point. Get inside it, or go for the
+               legs. Cuts.
     Archer     Runs from you. Use cover, throw things, corner him.
-    Warden     War pick, heavy plate, drops a cage. Batter the plate off.
+    Bruiser    PLATE, bare head. Great hammer, mostly heavies: a light stops one,
+               or dodge past it. Crushing blows.
+    Duelist    PADDING. Parries a steady rhythm. Vary it, and kick him. Cuts.
+    Warden     PLATE, all over. War pick, drops a cage. Mostly on his guard:
+               kick him open, and batter it off.
+    Berserker  PADDING, under a wolf's skin. One heavy after another, and hardly
+               guards: stop each with a light. Cuts.
+    Halberdier MAIL, and a feathered hat. Long, slow heavies: get in close and
+               stop them with lights. Points.
+    Shield-bearer  MAIL, behind a shield as tall as he is. Lights ring off it:
+               kick him open, then thrust. Points.
+    Fallen Knight  PLATE, and pale eyes under a helm like yours. Quick blows in
+               long strings: block them out, or parry. Crushing blows.
+    Scullion   PLATE: a baking tray and a cooking pot. Hurt, he runs off to eat,
+               and it mends him. Strike him while he eats: he chokes, and
+               stands open. Crushing blows.
     Snuffer    Comes out of the dark, and no blade finds it there. Bring a
                torch, in your hand or laid on the ground.
     Mummer     Vanishes and runs round behind you. Follow the gold dust and the
@@ -398,8 +501,16 @@ GAME MODES
   WHOSE FLOORS THESE ARE
     The floors down to a boss are his, and named after him. The walls and
     the guards tell you who waits below: shackles for the Gaoler, hams for
-    the Glutton, lanterns gone dark for the Lantern-Eater. Learn to beat his
-    guards and you know half of how to beat him.
+    the Glutton, lanterns gone dark for the Lantern-Eater. Each boss has one
+    kind of foe of his own, who fights as he does. Learn to beat them and you
+    know half of how to beat him. Four in ten of the foes there are his own,
+    half are the King's common soldiers (strikers, spearmen, archers and
+    shield-bearers, on every floor), and the odd one is somebody else's.
+    (On the first floors those you would meet later stay away.)
+      Castellan      Bruisers         Champion       Duelists
+      Headsman       Berserkers       Herald         Halberdiers
+      Glutton        Scullions        Lantern-Eater  Snuffers
+      Gaoler         Wardens          Masquerade     Mummers
 
   BEASTS
     Hound      From floor 4, lying by the guards. It smells you in the dark.
@@ -416,13 +527,27 @@ GAME MODES
   BOSSES
     A red mark on the floor is where a blow will land; its fill is the time
     you have left. A boss is never floored or thrown. His armour comes off in
-    stages, and where it is off he is hurt more. Falling for his weakness costs
-    him the most breath:
+    stages, and WHAT IS UNDER IT IS OF ANOTHER KIND: the blow that was right is
+    wrong now. What he has on is written under his name. Bring two kinds of
+    blow, and change over [V] when he does:
+      Castellan      plate, then padding      (crush, then cut)
+      Headsman       mail, then padding       (point, then cut)
+      Gaoler         plate, then padding      (crush, then cut)
+      Champion       plate, then mail         (crush, then point)
+      Glutton        a pot lid, then blubber  (crush, then cut)
+      Lantern-Eater  rags, all through        (cut)
+      Masquerade     mail, then padding       (point, then cut)
+      Herald         mail, then padding       (point, then cut)
+      The King       plate, mail, padding     (crush, point, cut)
+    It always goes from hard to soft. Aprons, tabards, robes and chains are
+    only worn on top: look at what is under them.
+    Beat a piece off sooner with the right blow. Where nothing is left on him he
+    is hurt most. Falling for his weakness costs him the most breath:
     - What has hold of you lets go if you pull: tap attack until the ring round
       your aim is full. A partner's blows help.
     - The Castellan: a wall from the front. Get round behind, or stand before a
       column when he rushes: each one he runs into cracks his shield, and the
-      third breaks it. Then he throws off his armour and whirls his mace: walk
+      third breaks it. Then he throws off his plate and whirls his mace: walk
       out of the ring, and strike while he is dizzy.
     - The Headsman: strike a bell to lift his sentence. When it runs out he
       reaches for you: dodge out of the ring. Caught, you are dragged to his
