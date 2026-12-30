@@ -1,6 +1,6 @@
 ================================================================================
                          STICK IT TO THE KING — MANUAL
-                  Version 0.14.0, test release of 29 December 2026
+                  Version 0.14.1, test release of 29 December 2026
 ================================================================================
 
 IN SHORT
@@ -158,8 +158,10 @@ THE FIGHT
   - A heavy sweep at the legs floors a man who is swinging, nearly out of
     breath, or caught from the side. One who stands ready only goes to a knee.
     Low blows are shorter and cost more breath.
-  - Two foes may come at you at once, and three from floor 10, but never with
-    both blows together: meet one, then the other. They can hit each other.
+  - Two foes may come at you at once, and three from floor 10, but they strike in
+    turn: one has his blows, and only then the next. Meet the one, then turn to
+    the other. On the first three floors any third man stands back until one of
+    them falls, unless you go for him. They can hit each other.
   - Walking away is no rest. A foe steps in and out before you, cuts off your
     way, and runs after you if you only back off; stop to breathe while he has
     more breath than you, and he comes. Turn him with a guard, a kick or a wall.
