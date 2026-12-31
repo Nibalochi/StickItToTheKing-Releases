@@ -1,3 +1,5 @@
+![King Aldous on his throne](banner.png)
+
 # Stick It to the King: test releases
 
 Test builds of a first-person dungeon crawler about a stick-figure knight and the King whose labyrinth this is. For Windows and Linux.
