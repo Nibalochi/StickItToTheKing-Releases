@@ -1,6 +1,6 @@
 ================================================================================
                          STICK IT TO THE KING — MANUAL
-                  Version 0.14.1, test release of 29 December 2026
+                  Version 0.15.0, test release of 30 December 2026
 ================================================================================
 
 IN SHORT
@@ -296,6 +296,9 @@ YOUR GEAR
     Mouse: drag things. Right-Click or F puts a thing on, readies it or eats it.
     Keys and pad: arrows or stick to move, Enter or A to use or lift.
     R (Y) turns a lifted thing, G (View) drops it.
+    Over a weapon or a piece of armour a small card sets it beside what you
+    wear: green is better, red is worse. For what lies on the ground the words
+    under your aim say it.
 
   THE TENT in the Courtyard holds your CACHE, 10 by 12 blocks, and your bank.
   What is in it is safe. The FREE SET is always there: a sword, a shield, an
@@ -341,7 +344,8 @@ FALLING, AND GETTING HOME
 
   You bring your gear and coins home by the stairs up after a boss, or by a
   hidden way out: now and then there is a crack behind one of the King's
-  tabards. Going back by the pause menu gives up all you carried.
+  tabards. Its hem stirs, the draught whistles, and cold light shows on the
+  floor under it: tear it down. Going back by the pause menu gives up all you carried.
 
   The Daily Seed gives you one life.
 
@@ -354,7 +358,7 @@ GAME MODES
     once you have done it all. You cannot die here.
     - Your tent: cache, bank and free set. The second tent is Player 2's.
     - The armourer at the grindstone, and the armoury beside him. Its mirror
-      sets how you look (face, hair, beard and hair colour are free); there you
+      sets how each of you looks (face, hair, beard and hair colour are free); there you
       can hide your helmet or all your armour (hidden, it is still worn, and a
       helmet still narrows your sight).
     - The great west door: the duels and co-op.
@@ -421,10 +425,16 @@ GAME MODES
       A great blade swings from wall to wall: it does not stop. Go when it has
       passed. A wire across the way lets go a ram on chains, or bolts from slits
       in the wall. Creep, and you step over it; a dodge goes over it too, and a
-      low blow or something thrown springs it from a distance. The guards know
-      where the traps are, so knock them in.
-    - Guards see and hear. An eye over a guard fills as it notices you:
-      creep, keep to the dark and stay out of its sight, and a blow in the
+      low blow or something thrown springs it from a distance. Guards on their
+      rounds mind the traps. One who runs at you, or is out of breath, does not:
+      lead him over a wire, or knock him in.
+    - A RAISED GUARD helps against traps, if you face what comes. A shield stops
+      bolts and the swinging blade; the ram and a blast still shove you and hurt
+      less. A weapon alone takes only part of it. Each costs breath. Spikes from
+      the floor come from below: no guard helps.
+    - Guards see and hear. An eye over a guard fills as it notices you, in about
+      a second close by, two or more from far off or in the dark: step out of
+      sight before it is full. Creep, keep to the dark and stay out of its sight, and a blow in the
       back opens it at once.
     - Guards start AT EASE: weapon on the shoulder, spear upright. They stroll,
       stop to talk to each other, and see little at their sides. Some walk
@@ -432,14 +442,20 @@ GAME MODES
     - A knight who stands still or creeps is harder to see than one who walks,
       and one who runs is easiest. Tall furniture hides you; a table does if
       you creep or keep still.
+    - Walk into a JAR and it goes over, and everyone near hears it smash.
+      Creep, and it only rocks.
     - A guard who comes upon a body, broken furniture or a light put out goes
       to look, calls the others near, and searches round about. For a minute
       they are ON GUARD: they see wider and further, and are sure of it
       sooner. Carry a body out of their way, or do not leave one.
-    - At each stairwell you may swear an OATH for the next floor: four of
-      sixteen are offered (raise no guard, never dodge, wear no helmet, fell
-      two foes who never saw you...). Keep it
-      and it pays coins and a blessing, for the rest of the run: Might
+    - At each stairwell you may swear an OATH for the next floor: a deed to
+      do there (stop eight blows, knock four pieces of armour off, slay every
+      foe...). Four are offered, only such as that floor can give. Keep it
+      and it pays coins and a blessing; done by half, one stack of the
+      blessing. An undone Oath costs you nothing. A HARD VOW pays double and
+      can be broken. "Not yet" (Escape or B) takes you back to finish what
+      you swore, and the last three foes of a Hunt show on the compass. The
+      blessings are for the rest of the run: Might
       (damage), Vigour (health), Ward (damage taken), Wind and Breath
       (stamina), Wrath (heavy blows), Fleet Foot, Shadow (foes see and hear
       you from less far), Iron (gear wears slower), the Red Cup (health for
@@ -458,7 +474,8 @@ GAME MODES
       every boss's hall and at the lift by the labyrinth's gate in the
       courtyard. Nothing goes from it to your tent by itself.
       SELL ALL turns it into gold, at the armourer's prices and straight into
-      your bank. Each knight has his own. On the Daily Seed you can take out
+      your bank. BANK YOUR COINS sends up what you carry in gold: nobody can
+      take that from you any more. Each knight has his own store. On the Daily Seed you can take out
       only what you laid in on that run.
 
   WHO YOU WILL MEET
@@ -489,9 +506,10 @@ GAME MODES
                and it mends him. Strike him while he eats: he chokes, and
                stands open. Crushing blows.
     Snuffer    Comes out of the dark, and no blade finds it there. Bring a
-               torch, in your hand or laid on the ground.
+               torch, in your hand or laid on the ground. Miss him, and he is
+               smoke for a moment.
     Mummer     Vanishes and runs round behind you. Follow the gold dust and the
-               bells, and turn.
+               little bells, and turn.
 
     LOOK AT HIS FACE. It tells you what sort of man he is, before the first
     blow, and so does the word by his name when you lock on to him:
@@ -541,6 +559,9 @@ GAME MODES
       Masquerade     mail, then padding       (point, then cut)
       Herald         mail, then padding       (point, then cut)
       The King       plate, mail, padding     (crush, point, cut)
+    Leave the hall and he comes after you, faster than you walk. The Gaoler, the
+    Lantern-Eater, the Masquerade and the King shut the way out instead, and
+    nothing thrown in from outside hurts them. Stay away long and a boss heals.
     It always goes from hard to soft. Aprons, tabards, robes and chains are
     only worn on top: look at what is under them.
     Beat a piece off sooner with the right blow. Where nothing is left on him he
@@ -591,7 +612,7 @@ GAME MODES
     left, Player 2 (gold sash) on the right, with Player 2's vitals card at
     the bottom of the right half. Each has their own tent,
     pack, coins and weapons, looks through their own knight's eyes and locks on
-    for themselves. Hand something over by dropping it.
+    for themselves. Hand something over by dropping it, in the Courtyard too.
     - With two of you, one more enemy may attack at a time in all. Ordinary
       enemies have 10% more health against two; they tire as they do against one.
     - A boss has 36% more health against two and tires far later, and holds a
@@ -604,7 +625,8 @@ GAME MODES
       brings a downed partner back up.
     - Either player can eat a Feast (it heals whoever eats it), take the
       Vault Key, take the stairwell down or enter the courtyard's gate.
-    - You choose together: each picks an Oath at the stairs, and each steps
+    - You choose together: each picks an Oath at the stairs (either of you
+      can turn back), you keep it together, and each steps
       onto the relic they want after a boss. If you differ, a coin decides.
     - Mastery is shared: each player earns it for the weapon they hold.
     - Each half shows its own knight's wounds and helmet. The winded fog is off
