@@ -1,6 +1,6 @@
 ================================================================================
                          STICK IT TO THE KING — MANUAL
-                  Version 0.15.0, test release of 30 December 2026
+                  Version 0.15.1, test release of 31 December 2026
 ================================================================================
 
 IN SHORT
@@ -26,7 +26,8 @@ CONTROLS
   Right-Click (hold)    Strike with what you block with. A shield BASHES;
     + Left-Click        a torch goes in his face; anything else shoves him
                         back. Keep the left button down for a heavy instead
-  Space                 Dodge
+  Space                 Dodge the way you are moving, or straight back
+                        if you stand still
   E                     Kick; also uses what you stand at: your tent, the
                         armourer's shop, his mirror, doors, gates and stairs
   V                     Your other weapon. Kept down, the one you put away is
@@ -55,7 +56,7 @@ CONTROLS
   M (hold)              The map
   H                     Show or hide the controls on the screen
   R                     Try again (in the labyrinth: wake at the stairs)
-  Enter                 On to the next duel
+  Enter                 On to the next duel, whenever you are ready
   Esc                   Pause: settings, back to the Courtyard
 
 GAMEPAD (XBOX / PLAYSTATION)
@@ -66,8 +67,9 @@ GAMEPAD (XBOX / PLAYSTATION)
   RB / R1               Tap: light blow. Hold: heavy blow
   LB or LT / L1 or L2   Block, or parry at the flash
   LB + RB / L1 + R1     Bash, or shove, from behind your block
-  B / Circle            Dodge
-  A / Cross             Kick; open the tent, shop or armoury
+  B / Circle            Dodge (back, if you stand still)
+  A / Cross             Kick; open the tent, shop or armoury. Held, once a
+                        duel is won: on to the next
   Y / Triangle          Your other weapon (held: throw it down)
   RT / R2               Take up, take, throw what you carry
   LB + RT / L1 + R2     Raise your weapon; let RT (R2) go to throw it
@@ -97,6 +99,10 @@ THE FIGHT
   dodging and being hit all cost it; a parry gives some back. It returns when
   you stop. At nothing you are WINDED: your guard drops and you can be floored.
   The same goes for them. A winded foe is the moment for a heavy blow.
+  FLOORED, you lie on your back: dodge, and you roll away at once. What floors
+  you is a heavy when you are out of breath, a heavy at your legs when it
+  catches you swinging, a kick when you are winded, and a bruiser's charge if
+  you stand in its lane. Never twice running.
 
   Beside the flasks stand your gold (and what this run has brought, which you
   could still lose), what the things in your pack would sell for, the cloak or
@@ -150,7 +156,10 @@ THE FIGHT
     The leg needs a moment before the next one, and a foe you kicked just now
     stands braced for another, unless he has his guard up: that a kick always
     opens.
-  - Bleeding is stopped by the cloak, or by eating something.
+  - Bleeding is stopped by the cloak, or by eating something. Spikes and traps
+    open wounds that do not close, up to three, and each costs you as much as
+    the first: the red drop by your purse counts them. A blade's cut shows
+    there too, and closes by itself.
   - A guard is held high or low: high leaves the legs open, low the head. You
     can see which. He moves it after you strike.
   - A blade that rings off a guard is not lost: look at another part, strike
@@ -258,6 +267,8 @@ WEAPONS
   THROWN, a weapon strikes the part you looked at. Whatever has a
   point or an edge goes in and stays in him; maces, flails and hammers batter.
   A man who has not seen you takes far more. What is thrown is still yours: fetch it.
+  And it knocks him down, like anything you throw at him then but a stone. (An
+  elite keeps his feet.)
 
   A DEAD MAN in your arms (Middle-Click to lift him) is a shield: hold your
   guard up and he takes blows and arrows from the front, four or so, before
@@ -293,7 +304,9 @@ YOUR GEAR
   THE PACK (I, D-pad Down) is a grid of 5 by 6 blocks. Everything takes up
   room: a dagger 1 by 2, a sword 1 by 4, a breastplate 3 by 4. Your pack does
   not stop the world: look for a quiet corner.
-    Mouse: drag things. Right-Click or F puts a thing on, readies it or eats it.
+    Mouse: drag things; one let go near a place that takes it goes there.
+    Put down on another thing, the two change places, if each fits where the
+    other lay. Right-Click or F puts a thing on, readies it or eats it.
     Keys and pad: arrows or stick to move, Enter or A to use or lift.
     R (Y) turns a lifted thing, G (View) drops it.
     Over a weapon or a piece of armour a small card sets it beside what you
@@ -328,7 +341,8 @@ YOUR GEAR
   The fallen leave what they wore and carried, as worn as the fight left it.
   Smash a weapon rack or an armour stand for something basic. The rack by
   the stairs you came down always has a weapon for a kind of blow (cut, point
-  or crush) you carry nothing for.
+  or crush) you carry nothing for. One KICK breaks a rack, a stand, a
+  strongbox or a feast table; with a blade they take a few blows.
 
   THE ARMOURY beside him: your face, hair and beard (all free), plume and
   other finery.
@@ -357,10 +371,14 @@ GAME MODES
     you to parry. A checklist at the top left goes through the fight and hides
     once you have done it all. You cannot die here.
     - Your tent: cache, bank and free set. The second tent is Player 2's.
-    - The armourer at the grindstone, and the armoury beside him. Its mirror
+    - The armourer at his forge and anvil, and the armoury beside him. Its mirror
       sets how each of you looks (face, hair, beard and hair colour are free); there you
       can hide your helmet or all your armour (hidden, it is still worn, and a
       helmet still narrows your sight).
+    - The altar between the banners takes an OFFERING. Lay 40 coins on it (100
+      for a Second Life) and the blessing you choose goes down with you on
+      your next run. Until you set out you can take it back. In co-op each of
+      you may lay one, and both are for the two of you.
     - The great west door: the duels and co-op.
     - The gate in the far wall: the Endless Labyrinth.
     - The fountain heals. The green-cloaked sage teaches in parables.
@@ -368,7 +386,8 @@ GAME MODES
   DUELS (BOUTS 1 - 5)
     Five escalating arena duels: Striker, Spearman, 1v2 Flanking Pair,
     1v2 Heavy Bruiser, and the Master Duelist. You fight in the gear you wear
-    and keep it, win or lose. The nobles throw coins when you win; they go
+    and keep it, win or lose. The nobles throw coins when you win (the
+    crowd throws stones, but only at the loser); they go
     straight into your bank.
 
   CHAMPION'S GAUNTLET
@@ -442,6 +461,8 @@ GAME MODES
     - A knight who stands still or creeps is harder to see than one who walks,
       and one who runs is easiest. Tall furniture hides you; a table does if
       you creep or keep still.
+    - One room before each boss is TALL, with a gallery and moonlight falling
+      through a grating. Moonlight shows you as firelight does: go round it.
     - Walk into a JAR and it goes over, and everyone near hears it smash.
       Creep, and it only rocks.
     - A guard who comes upon a body, broken furniture or a light put out goes
@@ -717,7 +738,7 @@ SAVES AND SETTINGS
     Windows: %APPDATA%\Godot\app_userdata\Stick It to the King (3D prototype)
     Linux:   ~/.local/share/godot/app_userdata/Stick It to the King (3D prototype)
   Settings, in the pause menu, has two tabs. VIDEO: quality, shadows and
-  how far off they are drawn, edge smoothing, ambient occlusion, surface detail, heat shimmer, display, frame limit, render scale, bloom, how your eyes get used
+  how far off they are drawn, edge smoothing, ambient occlusion, bounced light, surface detail, heat shimmer, display, frame limit, render scale, bloom, how your eyes get used
   to the dark, camera movement, brightness, field of view and blood. AUDIO:
   music, blows, fires and menus, each as loud as you like.
 
