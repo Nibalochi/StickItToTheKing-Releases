@@ -1,14 +1,15 @@
 ================================================================================
                          STICK IT TO THE KING — MANUAL
-                  Version 0.15.1, test release of 31 December 2026
+                  Version 0.15.2, test release of 1 January 2027
 ================================================================================
 
 IN SHORT
 --------
-  You are a knight in a labyrinth that belongs to the King. Take what is in
-  your tent, go down, take more from those who are in your way, and get it home.
-  What you bring back is yours. What you wear when you fall is on somebody
-  else. Fell the King's eight servants, and he comes himself.
+  King Aldous is a tyrant, and you have come to pull him off his throne. His
+  men hold the labyrinth under the castle. Arm yourself in your tent and go
+  down: fell his eight servants, and he comes himself. Better arms are taken
+  from those who stand in your way. What you bring home is yours; what you wear
+  when you fall is on somebody else.
 
 
 CONTROLS
