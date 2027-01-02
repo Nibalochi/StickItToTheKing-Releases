@@ -4,7 +4,9 @@
 
 Test builds of a first-person dungeon crawler about a stick-figure knight and the King whose labyrinth this is. For Windows and Linux.
 
-**[Download the newest build](https://github.com/Nibalochi/StickItToTheKing-Releases/releases/latest)** and read [MANUAL.txt](MANUAL.txt) (it is in every download too).
+**[Play the free alpha on itch.io](https://nibalochi.itch.io/stick-it-to-the-king)**: screenshots, the teaser, and a place to tell us what you think.
+
+Or get it here: **[Download the newest build](https://github.com/Nibalochi/StickItToTheKing-Releases/releases/latest)** and read [MANUAL.txt](MANUAL.txt) (it is in every download too).
 
 - Windows: unpack the whole zip and start `StickItToTheKing.exe`. The build is not signed, so Windows may warn before the first start.
 - Linux: unpack the tar.gz and start `./StickItToTheKing.x86_64`.
